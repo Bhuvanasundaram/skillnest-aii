@@ -4,7 +4,7 @@ import './styles.css';
 
 type Skill = { name: string; level: number; required: number; category: string };
 type Course = { title: string; provider: string; duration: string; level: string; skill: string; type: string };
-const roles = ['Full Stack Developer', 'Frontend Developer', 'Backend Developer', 'Data Analyst', 'AI / ML Engineer', 'Cloud Engineer'];
+const roles = ['Full Stack Developer', 'Frontend Developer', 'Backend Developer', 'Data Analist', 'AI / ML Engineer', 'Cloud Engineer'];
 const initialSkills: Skill[] = [
   { name: 'Python', level: 78, required: 65, category: 'Programming' },
   { name: 'SQL', level: 72, required: 60, category: 'Data' },
